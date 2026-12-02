@@ -16,6 +16,20 @@ export interface Project {
 }
 export const projects: Project[] = [
 {
+  "title": "Girl and Wolf",
+  "year": 2026,
+  "yearSource": "https://latidofilms.com/films/girl-and-wolf/",
+  "director": "Roc Espinet",
+  "imdbUrl": "https://www.imdb.com/title/tt27819364/",
+  "omdbTitle": "Girl and Wolf",
+  "searchAliases": [
+    "Chica y lobo",
+    "Girl & Wolf"
+  ],
+  "poster": "/catalogue/girl-and-wolf-2026.jpg",
+  "posterFit": "contain"
+},
+{
   "title": "La dona invisible",
   "year": 2027,
   "yearSource": "Alta facilitada por CUBE — noviembre de 2026",

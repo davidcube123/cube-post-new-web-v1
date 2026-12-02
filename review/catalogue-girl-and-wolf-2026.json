@@ -1,0 +1,22 @@
+{
+  "title": {
+    "title": "Girl and Wolf",
+    "year": 2026,
+    "yearSource": "https://latidofilms.com/films/girl-and-wolf/",
+    "director": "Roc Espinet",
+    "imdbUrl": "https://www.imdb.com/title/tt27819364/",
+    "omdbTitle": "Girl and Wolf",
+    "searchAliases": [
+      "Chica y lobo",
+      "Girl & Wolf"
+    ],
+    "poster": "/catalogue/girl-and-wolf-2026.jpg",
+    "posterFit": "contain"
+  },
+  "checked": "2026-12-02",
+  "posterSource": "https://latidofilms.com/wp-content/uploads/2023/04/GIRL-AND-WOLF-POSTER-ENGLISH-GIJON-FESTIVAL-Low.png",
+  "creditSource": "https://www.imdb.com/title/tt27819364/",
+  "posterNote": "Official international festival poster from Latido Films; visually checked. JPEG encoding for web delivery.",
+  "dop": "Not verified; omitted",
+  "lut": "Not supplied; omitted"
+}
