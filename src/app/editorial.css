@@ -124,15 +124,15 @@ body{font-weight:400}p{color:#424550}h1{font-weight:400}h2,h3{font-weight:350}.e
 @media(max-width:650px){.immersive-spaces{padding-top:27px}.immersive-spaces .page-heading{padding:0 6vw;margin-bottom:23px}.space-journey{display:flex;flex-direction:column;gap:0;padding-right:0}.space-scene{height:clamp(330px,56svh,500px);border-radius:0 44px 0 0}.space-scene-caption{left:6vw;bottom:25px;max-width:60%}.space-scene-caption h2{font-size:30px}.room-photo-controls{right:18px;bottom:23px;gap:7px}.room-photo-controls button{width:42px;height:42px}.space-enlarge{right:18px;top:21px}.space-navigator{padding:25px 7vw 10px}.space-explore-label{font-size:16px}.navigator-stage{--nav-edge:145px;height:250px;max-width:350px}.space-orbit-selector{max-width:310px;height:68px}.cube-step-controls{max-width:310px}.room-contact-strip{padding:24px 6vw 8px}.space-hero-photo>img.turned-room{transform:rotate(90deg) scale(.8)}}
 @media(prefers-reduced-motion:reduce){.navigator-cube{transition:none}.space-hero-photo>img{animation:none}}
 
-/* Approved console-style home key: the corporate artwork remains untouched. */
-.editorial-header .brand-key{display:flex;align-items:center;gap:22px;padding:9px 20px;border:1px solid transparent;border-radius:16px;background:linear-gradient(165deg,#383b3e 0%,#171a1c 44%,#0b0d0e 85%,#292c2e) padding-box,linear-gradient(110deg,#d65c60,#44876a 48%,#486bd5) border-box;box-shadow:inset 0 2px 2px #ffffff40,inset 0 -3px 4px #ffffff15,0 4px 0 #060809,0 7px 12px #0007;color:white;transition:transform .18s,box-shadow .18s}
-.brand-key .brand-home{display:flex;gap:12px;align-items:center;border-left:1px solid #77797a;padding-left:20px;font-size:14px;white-space:nowrap}
-.editorial-header .brand-key:hover{transform:translateY(-2px);box-shadow:inset 0 2px 3px #ffffff50,inset 0 -3px 4px #ffffff15,0 5px 0 #060809,0 9px 15px #0008}
-.editorial-header .brand-key:active{transform:translateY(2px);box-shadow:inset 0 2px 4px #0007,0 1px 0 #060809}
+/* Flat editorial home link: retain the original corporate PNG and home affordance. */
+.editorial-header .brand-key{display:flex;align-items:center;gap:18px;padding:8px 0;border:0;border-radius:4px;background:none;box-shadow:none;color:white;transition:opacity .18s ease}
+.brand-key .brand-home{display:flex;gap:10px;align-items:center;border-left:1px solid #ffffff36;padding-left:17px;font-size:13px;white-space:nowrap;color:#e3e3df}
+.editorial-header .brand-key:hover{opacity:.82}
+.editorial-header .brand-key:active{opacity:.68}
 .brand-key:focus-visible{outline:2px solid white;outline-offset:4px}
-@media(min-width:761px) and (max-width:1100px){.editorial-header{gap:18px}.editorial-header nav{gap:16px}.editorial-header .brand-key{gap:14px;padding:8px 14px}.brand-key .brand-home{padding-left:14px;gap:8px}.brand-key img{width:90px}}
-@media(max-width:760px){.editorial-header{padding:0 4vw;gap:12px}.editorial-header .brand-key{padding:7px 12px;gap:12px;border-radius:12px}.brand-key img{width:76px;height:32px}.brand-key .brand-home{padding-left:12px;gap:7px}.brand-home svg{width:16px}.languages{gap:4px}.menu-toggle{font-size:13px}}
-@media(max-width:360px){.editorial-header{gap:8px}.editorial-header .brand-key{padding:7px 9px;gap:8px}.brand-key .brand-home{padding-left:8px}.brand-home svg{display:none}}
+@media(min-width:761px) and (max-width:1100px){.editorial-header{gap:18px}.editorial-header nav{gap:16px}.editorial-header .brand-key{gap:14px;padding:8px 0}.brand-key .brand-home{padding-left:14px;gap:8px}.brand-key img{width:90px}}
+@media(max-width:760px){.editorial-header{padding:0 4vw;gap:12px}.editorial-header .brand-key{padding:7px 0;gap:12px;border-radius:4px}.brand-key img{width:76px;height:32px}.brand-key .brand-home{padding-left:12px;gap:7px}.brand-home svg{width:16px}.languages{gap:4px}.menu-toggle{font-size:13px}}
+@media(max-width:360px){.editorial-header{gap:8px}.editorial-header .brand-key{padding:7px 0;gap:8px}.brand-key .brand-home{padding-left:8px}.brand-home svg{display:none}}
 @media(prefers-reduced-motion:reduce){.team-lut,.editorial-header .brand-key{transition:none}.optical-member:hover .team-lut,.optical-member:focus-within .team-lut{transform:none}}
 
 .editorial-header .brand-key{width:auto;height:auto;overflow:visible}
@@ -162,3 +162,19 @@ body{font-weight:400}p{color:#424550}h1{font-weight:400}h2,h3{font-weight:350}.e
 .reel-short .reel-track{animation:none}.reel-short .reel-set[aria-hidden]{display:none}.reel-short .reel-window{overflow-x:auto}
 .reel-poster .poster-fallback{width:148px;height:218px;aspect-ratio:auto;border-radius:5px;padding:14px}.reel-poster .poster-fallback strong{font-size:21px;overflow-wrap:anywhere}.poster-fallback small{font-size:11px;font-weight:400}
 @media(max-width:600px){.reel-poster .poster-fallback{width:122px;height:180px;padding:10px}.reel-poster .poster-fallback strong{font-size:18px}}
+
+
+/* Portfolio hierarchy and explicit team responsibilities. */
+.upcoming-projects{border-top:1px solid var(--line);margin-top:7px;padding-top:26px}
+.upcoming-projects .reel-heading{flex-wrap:wrap;gap:8px 16px}
+.upcoming-projects .reel-heading h3{font-size:clamp(20px,2.1vw,28px);font-weight:550;letter-spacing:-.04em}
+.upcoming-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;max-width:760px;margin-top:18px}
+.upcoming-project{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 18px;background:#ffffff65;border:1px solid #b9bdbb;border-radius:8px;min-height:76px;color:var(--ink);transition:background .2s,border-color .2s}
+.upcoming-project:hover{background:#fff;border-color:#646864}
+.upcoming-project strong{display:block;font-size:17px;font-weight:550;line-height:1.35;overflow-wrap:anywhere;letter-spacing:-.025em}
+.upcoming-project small{display:block;font-size:11px;color:#565c5d;margin-top:6px;letter-spacing:.02em}
+.upcoming-project>span:last-child{font-size:20px;color:#174ad9;flex-shrink:0}
+.optical-member-info .member-role{font-size:12px;line-height:1.45;font-weight:500;letter-spacing:.015em;color:#484f51;margin:7px 0 0;max-width:24ch;overflow-wrap:anywhere}
+.optical-member-info .imdb-link{margin-top:11px}
+@media(min-width:1051px){.optical-member-info .member-role{font-size:13px}}
+@media(max-width:600px){.upcoming-list{grid-template-columns:1fr}.upcoming-project{min-height:64px}.optical-member-info .member-role{font-size:12px}.optical-member-info .imdb-link{margin-top:9px}}

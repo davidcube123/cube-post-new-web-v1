@@ -36,7 +36,11 @@ export function ProjectGallery({ featured = false, carousel = false }: { feature
   const years = Array.from(
     new Set(projects.flatMap((p) => (p.year ? [p.year] : []))),
   ).sort((a, b) => b - a);
-  const [filter, setFilter] = useState(carousel ? "all" : String(years[0] || "all"));
+  // Years without any published artwork remain discoverable, but do not lead the portfolio.
+  const hasArtwork = (year: number) => projects.some((p) => p.year === year && p.poster && p.imageKind !== "pending");
+  const completedYears = years.filter(hasArtwork);
+  const upcomingYears = years.filter((year) => !hasArtwork(year));
+  const [filter, setFilter] = useState(carousel ? "all" : String(completedYears[0] || years[0] || "all"));
   const [paused, setPaused] = useState(false);
   useEffect(() => {
     const params = new URLSearchParams(window.location.hash.includes("?") ? window.location.hash.split("?")[1] : window.location.search);
@@ -69,14 +73,15 @@ export function ProjectGallery({ featured = false, carousel = false }: { feature
             (filter === "archive" && !p.year) ||
             String(p.year) === filter) &&
           [p.title, ...(p.searchAliases || [])].some((title) => normalize(title).includes(normalize(query))),
-      ).sort((a, b) => (b.year || 0) - (a.year || 0));
+      ).sort((a, b) => Number(upcomingYears.includes(a.year || 0)) - Number(upcomingYears.includes(b.year || 0)) || (b.year || 0) - (a.year || 0));
   return (
     <>
       {!featured && (
         <div className="archive-tools">
           {!carousel && <div className="year-tabs" aria-label={es ? "Año" : "Year"}>
             {[
-              ...years.map(String),
+              ...completedYears.map(String),
+              ...upcomingYears.map(String),
               ...(projects.some((p) => !p.year) ? ["archive"] : []),
               "all",
             ].map((y) => (
@@ -93,7 +98,9 @@ export function ProjectGallery({ featured = false, carousel = false }: { feature
                     ? es
                       ? "Archivo"
                       : "Archive"
-                    : y}
+                    : upcomingYears.some((year) => String(year) === y)
+                      ? (es ? `Próximos · ${y}` : `Upcoming · ${y}`)
+                      : y}
               </button>
             ))}
           </div>}
@@ -110,7 +117,7 @@ export function ProjectGallery({ featured = false, carousel = false }: { feature
         </div>
       )}
       {carousel && !query.trim() ? <div className={`year-reels${paused || selected ? " is-paused" : ""}`}>
-        {years.map((year, index) => {
+        {completedYears.map((year, index) => {
           const films = projects.filter(p => p.year === year);
           return <section className={`year-reel ${films.length < 8 ? "reel-short" : ""} ${index % 2 ? "reel-left" : "reel-right"}`} key={year} aria-label={`${es ? "Trabajos" : "Works"} ${year}`}>
             <div className="reel-heading"><h3>{year}</h3><span>{films.length} {es ? "trabajos" : "works"}</span></div>
@@ -121,6 +128,17 @@ export function ProjectGallery({ featured = false, carousel = false }: { feature
                 </button>)}
               </div>)}
             </div></div>
+          </section>;
+        })}
+        {upcomingYears.map((year) => {
+          const films = projects.filter((p) => p.year === year);
+          return <section className="upcoming-projects" key={year} aria-label={`${es ? "Próximos proyectos" : "Upcoming projects"} ${year}`}>
+            <div className="reel-heading"><h3>{es ? "Próximos proyectos" : "Upcoming projects"} · {year}</h3><span>{films.length} {es ? "trabajos" : "works"}</span></div>
+            <div className="upcoming-list">
+              {films.map((p) => <button className="upcoming-project" key={p.title} aria-label={`${es ? "Ver ficha de" : "View"} ${p.title}`} onClick={(e) => {opener.current = e.currentTarget; setSelected(p);}}>
+                <span><strong>{p.title}</strong><small>{es ? "Cartel pendiente" : "Poster pending"}</small></span><span aria-hidden="true">↗</span>
+              </button>)}
+            </div>
           </section>;
         })}
       </div> : <div className={featured ? "project-grid featured-grid" : "project-grid"}>
