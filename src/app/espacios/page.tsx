@@ -26,7 +26,7 @@ export default function Spaces() {
             <img key={photo.id} src={photo.hero || photo.src} alt={photoLabel(position)} className={photo.rotation ? "turned-room" : photo.portrait ? "portrait-room" : ""} fetchPriority="high"/>
             <span className="spaces-expand" aria-hidden="true">+</span>
           </button>
-          <div className="space-scene-caption" aria-live="polite"><span className="spaces-photo-kicker">{String(zone+1).padStart(2,"0")} · CUBE POST</span><h2>{title}</h2></div>
+          <h2 className="sr-only" aria-live="polite">{title}</h2>
         </div>
         <div className="spaces-film-row"><div className="room-contact-strip" aria-label={es ? "Fotografías del espacio" : "Space photographs"}>{group.photos.map((id, i) => <button key={id} aria-label={`${es ? "Ver" : "View"} ${photoLabel(i)}`} aria-pressed={i === position} onClick={() => setPosition(i)}><img src={spacesById[id].thumb} alt=""/></button>)}</div>
           <div className="spaces-photo-nav"><span aria-live="polite">{String(position+1).padStart(2,"0")} / {String(group.photos.length).padStart(2,"0")}</span><button disabled={position === 0} aria-label={es ? "Fotografía anterior" : "Previous photograph"} onClick={() => setPosition(p => p - 1)}>←</button><button disabled={position === group.photos.length - 1} aria-label={es ? "Fotografía siguiente" : "Next photograph"} onClick={() => setPosition(p => p + 1)}>→</button></div>

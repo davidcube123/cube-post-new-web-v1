@@ -22,18 +22,6 @@ export const spaceImages: SpaceImage[] = [
     "thumb": "/espacios/preview/original-4-thumb.webp"
   },
   {
-    "id": "original-5",
-    "src": "/espacios/color_3.jpg",
-    "thumb": "/espacios/preview/original-5-thumb.webp",
-    "portrait": true
-  },
-  {
-    "id": "original-6",
-    "src": "/espacios/logo_cube_resolve.jpeg",
-    "thumb": "/espacios/preview/original-6-thumb.webp",
-    "portrait": true
-  },
-  {
     "id": "original-7",
     "src": "/espacios/lounge_bar.jpg",
     "thumb": "/espacios/preview/original-7-thumb.webp",
@@ -45,29 +33,6 @@ export const spaceImages: SpaceImage[] = [
     "thumb": "/espacios/preview/original-8-thumb.webp"
   },
   {
-    "id": "original-9",
-    "src": "/espacios/cubo_lmt_decoracion.jpg",
-    "thumb": "/espacios/preview/original-9-thumb.webp",
-    "portrait": true
-  },
-  {
-    "id": "original-10",
-    "src": "/espacios/entrada.jpg",
-    "thumb": "/espacios/preview/original-10-thumb.webp"
-  },
-  {
-    "id": "original-11",
-    "src": "/espacios/bar_color_.jpg",
-    "thumb": "/espacios/preview/original-11-thumb.webp",
-    "portrait": true
-  },
-  {
-    "id": "original-12",
-    "src": "/espacios/recepcion.jpg",
-    "thumb": "/espacios/preview/original-12-thumb.webp",
-    "portrait": true
-  },
-  {
     "id": "original-13",
     "src": "/espacios/pasillo_entrada.jpg",
     "thumb": "/espacios/preview/original-13-thumb.webp",
@@ -77,11 +42,6 @@ export const spaceImages: SpaceImage[] = [
     "id": "original-14",
     "src": "/espacios/HW.jpg",
     "thumb": "/espacios/preview/original-14-thumb.webp"
-  },
-  {
-    "id": "original-15",
-    "src": "/espacios/san.jpg",
-    "thumb": "/espacios/preview/original-15-thumb.webp"
   },
   {
     "id": "original-16",
@@ -101,26 +61,6 @@ export const spaceImages: SpaceImage[] = [
     "portrait": true
   },
   {
-    "id": "original-19",
-    "src": "/espacios/logo_CUbe_entrada.jpg",
-    "thumb": "/espacios/preview/original-19-thumb.webp",
-    "portrait": true
-  },
-  {
-    "id": "original-20",
-    "src": "/espacios/20260213_151041.jpg",
-    "thumb": "/espacios/preview/original-20-thumb.webp",
-    "rotation": 90,
-    "portrait": true
-  },
-  {
-    "id": "original-21",
-    "src": "/espacios/20260213_151138.jpg",
-    "thumb": "/espacios/preview/original-21-thumb.webp",
-    "rotation": 90,
-    "portrait": true
-  },
-  {
     "id": "original-22",
     "src": "/espacios/20260213_150715.jpg",
     "thumb": "/espacios/preview/original-22-thumb.webp",
@@ -133,25 +73,6 @@ export const spaceImages: SpaceImage[] = [
     "thumb": "/espacios/preview/original-23-thumb.webp",
     "rotation": 90,
     "portrait": true
-  },
-  {
-    "id": "original-24",
-    "src": "/espacios/20260213_151148.jpg",
-    "thumb": "/espacios/preview/original-24-thumb.webp",
-    "rotation": 90,
-    "portrait": true
-  },
-  {
-    "id": "original-25",
-    "src": "/espacios/20251231_100137.jpg",
-    "thumb": "/espacios/preview/original-25-thumb.webp",
-    "rotation": 90
-  },
-  {
-    "id": "pasillo-color",
-    "src": "/espacios/preview/pasillo-color-full.webp",
-    "hero": "/espacios/preview/pasillo-color-hero.webp",
-    "thumb": "/espacios/preview/pasillo-color-thumb.webp"
   },
   {
     "id": "lounge-amarillo",
@@ -179,36 +100,31 @@ export const spaceZones = [
     "es": "Salas de color",
     "en": "Colour rooms",
     "photos": [
-      "original-2",
       "original-1",
-      "pasillo-color",
+      "original-2",
+      "original-7",
       "original-4",
-      "original-3",
-      "original-5"
+      "original-3"
     ]
   },
   {
     "id": "image",
-    "es": "Imagen y color",
-    "en": "Image & colour",
+    "es": "Salas y espacios de trabajo",
+    "en": "Workrooms & workspaces",
     "photos": [
-      "original-6",
+      "original-22",
       "zona-trabajo",
-      "original-7",
-      "original-8",
-      "original-9"
+      "original-14"
     ]
   },
   {
     "id": "meeting",
-    "es": "Encuentros",
-    "en": "Gathering spaces",
+    "es": "Recepción y zonas comunes",
+    "en": "Reception & common areas",
     "photos": [
       "lounge-amarillo",
-      "original-10",
       "recepcion-lounge",
-      "original-11",
-      "original-12",
+      "original-23",
       "original-13"
     ]
   },
@@ -217,9 +133,7 @@ export const spaceZones = [
     "es": "Infraestructura",
     "en": "Infrastructure",
     "photos": [
-      "original-16",
-      "original-15",
-      "original-14"
+      "original-16"
     ]
   },
   {
@@ -227,15 +141,9 @@ export const spaceZones = [
     "es": "Detalles de Cube",
     "en": "Cube details",
     "photos": [
-      "original-17",
+      "original-8",
       "original-18",
-      "original-19",
-      "original-20",
-      "original-21",
-      "original-22",
-      "original-23",
-      "original-24",
-      "original-25"
+      "original-17"
     ]
   }
 ];
